@@ -1,0 +1,7 @@
+path: C:\weapon_dataset
+train: train.txt
+val: train.txt
+nc: 2
+names:
+  0: Person
+  1: Weapon
